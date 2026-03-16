@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="chatt_title">Chatt</string>
+    <string name="chatt_subtitle">Simple mobile chat and notes.</string>
+    <string name="sign_in_facebook">Sign in with Facebook</string>
+    <string name="sign_in_twitter">Sign in with Twitter</string>
+    <string name="or_separator">or</string>
+    <string name="email_placeholder">Email</string>
+    <string name="password_placeholder">Password</string>
+    <string name="register_button">Register</string>
+    <string name="login_link">Log in</string>
+    <string name="forgot_password_link">I\'ve forgotten my password?</string>
+</resources>
